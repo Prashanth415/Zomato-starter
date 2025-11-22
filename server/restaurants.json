@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Pizza Palace",
+    "cuisine": "Italian",
+    "rating": 4.5,
+    "address": "MG Road, Bengaluru",
+    "image": "https://via.placeholder.com/300"
+  },
+  {
+    "name": "Biriyani House",
+    "cuisine": "Indian",
+    "rating": 4.7,
+    "address": "Banjara Hills, Hyderabad",
+    "image": "https://via.placeholder.com/300"
+  },
+  {
+    "name": "Sushi World",
+    "cuisine": "Japanese",
+    "rating": 4.3,
+    "address": "Brigade Road, Bengaluru",
+    "image": "https://via.placeholder.com/300"
+  },
+  {
+    "name": "Burger Town",
+    "cuisine": "Fast Food",
+    "rating": 4.1,
+    "address": "HSR Layout, Bengaluru",
+    "image": "https://via.placeholder.com/300"
+  }
+]
